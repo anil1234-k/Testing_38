@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Suite">
+<parameter name="browser" value="Chrome">
+<parameter name="URL" value="https://adactinhotelapp.com/"></parameter>
+</parameter>
+  <test thread-count="5" name="Test">
+    <classes>
+  <!--     <class name="Com_TestCases.TC_02_SearchHotelFunctionality"/>  --> 
+     <class name="Com_TestCases.TC_01_LoginFunctionality"/>  
+    </classes>
+  </test> <!-- Test -->
+</suite> <!-- Suite -->
